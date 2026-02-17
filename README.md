@@ -26,16 +26,16 @@ Resultados são impressos no console e o gráfico é salvo localmente em alta re
 1. Clone o repositório:
    ```bash
    git clone https://github.com/vitor-souza-ime/moore.git
-````
+
 
 2. Instale as dependências (Python 3.x):
 
-   ```bash
+
    pip install pandas numpy matplotlib
    ```
 3. Execute o script:
 
-   ```bash
+
    python main.py
    ```
 
